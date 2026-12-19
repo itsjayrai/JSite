@@ -2,6 +2,8 @@
 
 Interactive portfolio. Vue 3 + JavaScript, pre-rendered to static HTML with vite-ssg. No backend.
 
+*Disclaimer:* To anyone concerned of my use of Claude Code, yes there is the use of AI tooling in here. Although I have
+written many lines of code by hand throughout my education and professional career, I find myself now generally starting code templates now, fixing produced AI code, and ensuring that performance in order to keep up with the speed of programming today. I still continue to study programming and function within machine learning, as well as building and finetuning models.
 ## Run it
 
 ```bash
