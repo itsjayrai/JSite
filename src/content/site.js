@@ -12,9 +12,9 @@ export const site = {
   certifications: [{ name: 'CompTIA Security+ (SY0-701)', earned: '2026-12', verifyUrl: null }],
   email: "jayrai01@gmail.com",
   links: {
-    linkedin: null, // resume shows handle "jay-rai0"
+    linkedin: null,
     github: null,
-    youtube: 'https://www.youtube.com/@codewithj3625', // shown as "YouTube: CodeWithJay" (label set in HomePage.vue)
+    youtube: 'https://www.youtube.com/@codewithj3625',
     codewithjSite: null,
   },
   resumePdf: null, // On hold until the resume review is done; then set to '/resume.pdf' and add the file to /public

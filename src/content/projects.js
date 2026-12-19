@@ -241,6 +241,7 @@ export const projects = [
         body: [
           'React 18 with React Router, Firebase for the database and OAuth sign-in, and an Express server.',
           'Drag-and-drop and file uploads, a Dockerfile, and CI/CD with GitHub Actions.',
+          'Final project for UCSC CSE115A'
         ],
       },
       { heading: 'Process', body: ['Run as an agile team project with sprint plans, burnup charts, and sprint reports.'] },
