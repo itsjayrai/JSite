@@ -1,0 +1,9 @@
+# Old WordPress URLs -> new routes (301 = permanent)
+/projects                                /#work                    301
+/projects/                               /#work                    301
+/projects/a-stock-screening-application  /work/codewithj           301
+/projects/a-stock-screening-application/ /work/codewithj           301
+/projects/dinosaur-neat-implementation   /work/dinosaur-neat       301
+/projects/dinosaur-neat-implementation/  /work/dinosaur-neat       301
+/youtube                                 /work/codewithj           301
+/youtube/                                /work/codewithj           301
