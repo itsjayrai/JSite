@@ -1,0 +1,11 @@
+// Cloudflare Workers config: serve the pre-rendered site in dist/ as static assets (no Worker code).
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "jsite",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": "./dist",
+    // Unknown paths get dist/404.html with a real 404 status.
+    "not_found_handling": "404-page"
+  }
+}
